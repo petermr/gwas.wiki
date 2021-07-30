@@ -52,6 +52,34 @@ parkinsons/
 │   ├── eupmc_result.json
 │   ├── fulltext.pdf
 │   └── fulltext.xml
+
+....
+
+tree parkinsons/ | tail
+│   ├── eupmc_result.json
+│   ├── fulltext.pdf
+│   └── fulltext.xml
+├── PMC8221021
+│   ├── eupmc_result.json
+│   ├── fulltext.pdf
+│   └── fulltext.xml
+└── eupmc_results.json
+
+````
+
+## convert PDF to text
+
+(examples in `/Users/pm286/workspace/pyami/pyami/examples/examples.txt)`
+
+adapt to (currently have to have full local filenames)
+TODO
+/Users/pm286/workspace/pyami/pyami/examples/examples.txt
+````
+        python /Users/pm286/workspace/pyami/pyami/pyami.py \
+             --proj /Users/pm286/projects/gwas/parkinsons \
+             --glob   '/Users/pm286/projects/gwas/parkinsons/*/fulltext.pdf' \
+             --apply   pdf2txt \
+             --outfile   fulltext.pd.txt 
 ````
 
 
